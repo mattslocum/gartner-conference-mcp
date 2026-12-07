@@ -1,0 +1,13 @@
+# Secrets: browser HAR captures contain live session cookies and tokens
+*.har
+.env
+.env.*
+!.env.example
+
+# Agenda data cached from the Gartner API (conference content, possibly invite-only items)
+server/data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
